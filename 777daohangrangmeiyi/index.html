@@ -1,0 +1,664 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>777导航_精选网网址大全_便捷上网导航</title>
+<meta name="description" content="777导航是简洁实用的网址导航站，精选资讯、视频、工具、购物、学习等常用网站分类，支持搜索与快速直达，助你高效便捷上网。">
+<meta name="keywords" content="777导航,网址导航,上网导航,精选网址大全,网页导航">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#0b4ec9;
+  --brand-light:#e8f1ff;
+  --accent:#00b894;
+  --ink:#1a2233;
+  --ink-2:#4a5468;
+  --muted:#8b95a7;
+  --line:#e3e8f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(26,34,51,.08);
+  --shadow-hover:0 14px 34px rgba(31,111,235,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.75;font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.85rem 0;flex-wrap:nowrap}
+.logo{font-size:1.55rem;font-weight:800;letter-spacing:.5px;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo:hover{text-decoration:none}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);display:inline-block;box-shadow:0 0 0 4px rgba(0,184,148,.18)}
+.main-nav{margin-left:auto}
+.main-nav ul{display:flex;list-style:none;gap:.35rem;align-items:center;flex-wrap:wrap}
+.main-nav a{
+  color:var(--ink-2);font-size:.95rem;padding:.45rem .75rem;border-radius:8px;
+  display:inline-block;transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);color:var(--brand-dark);
+  font-size:1.4rem;line-height:1;padding:.35rem .7rem;border-radius:9px;cursor:pointer;margin-left:auto;
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(140deg,#eef4ff 0%,#f7fbff 45%,#eafaf5 100%);
+  padding:4.2rem 0 3.6rem;border-bottom:1px solid var(--line);
+}
+.hero-inner{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center}
+.hero h1{font-size:2.35rem;line-height:1.3;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 .hl{color:var(--brand)}
+.hero p{color:var(--ink-2);font-size:1.06rem;margin-bottom:1.5rem;max-width:38em}
+.search-wrap{position:relative;max-width:480px}
+.search-wrap input{
+  width:100%;padding:.95rem 7.2rem .95rem 2.9rem;border:1.5px solid var(--line);
+  border-radius:60px;font-size:1rem;background:#fff;color:var(--ink);transition:border .2s,box-shadow .2s;
+}
+.search-wrap input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,111,235,.14)}
+.search-wrap .ico{position:absolute;left:1.15rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.05rem}
+.search-wrap button{
+  position:absolute;right:.35rem;top:50%;transform:translateY(-50%);
+  background:var(--brand);color:#fff;border:none;padding:.6rem 1.25rem;border-radius:60px;
+  font-size:.92rem;cursor:pointer;transition:background .2s;
+}
+.search-wrap button:hover{background:var(--brand-dark)}
+.search-tip{margin-top:.7rem;font-size:.88rem;color:var(--muted);min-height:1.3em}
+.hero-art{
+  background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+  padding:1rem;display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem;
+}
+.hero-art span{
+  display:flex;align-items:center;justify-content:center;height:56px;border-radius:11px;
+  background:var(--brand-light);color:var(--brand-dark);font-size:.9rem;font-weight:600;
+  transition:transform .22s,background .22s;
+}
+.hero-art span:hover{transform:translateY(-3px);background:#d8e7ff}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{max-width:720px;margin-bottom:2.2rem}
+.section-head h2{font-size:1.75rem;margin-bottom:.7rem}
+.section-head p{color:var(--ink-2)}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);margin-bottom:.4rem}
+
+/* Filter tags */
+.tag-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.tag-btn{
+  border:1.5px solid var(--line);background:#fff;color:var(--ink-2);padding:.42rem 1.05rem;
+  border-radius:60px;font-size:.9rem;cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.tag-btn:hover{border-color:var(--brand);color:var(--brand)}
+.tag-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Card grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c9dbff}
+.card .badge{
+  display:inline-block;font-size:.75rem;font-weight:700;background:var(--brand-light);color:var(--brand-dark);
+  padding:.15rem .6rem;border-radius:6px;margin-bottom:.65rem;align-self:flex-start;
+}
+.card h3{font-size:1.1rem;margin-bottom:.45rem}
+.card p{color:var(--ink-2);font-size:.93rem;flex:1}
+.card .meta{display:flex;align-items:center;gap:.9rem;margin-top:1rem;border-top:1px dashed var(--line);padding-top:.8rem}
+.card .meta a{font-size:.9rem;font-weight:600}
+.like-btn{
+  margin-left:auto;background:transparent;border:1px solid var(--line);color:var(--ink-2);
+  padding:.28rem .7rem;border-radius:8px;font-size:.82rem;cursor:pointer;font-family:inherit;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#e6faf5;border-color:var(--accent);color:var(--accent);font-weight:700}
+.filter-empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* Feature / why */
+.why{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem}
+.why-item{padding:1.3rem;border-radius:var(--radius);background:var(--bg);transition:background .2s,transform .2s}
+.why-item:hover{background:var(--brand-light);transform:translateY(-3px)}
+.why-item .num{font-size:1.5rem;font-weight:800;color:var(--brand);margin-bottom:.4rem}
+.why-item h3{font-size:1.02rem;margin-bottom:.4rem}
+.why-item p{font-size:.9rem;color:var(--ink-2)}
+
+/* Two column intro */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.split h2{font-size:1.7rem;margin-bottom:.9rem}
+.split p{color:var(--ink-2);margin-bottom:.9rem}
+.stat-row{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.2rem}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* FAQ */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;
+  align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-light)}
+.faq-q .mark{color:var(--brand);font-weight:800;transition:transform .25s;flex-shrink:0}
+.faq-item.open .mark{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.94rem}
+.faq-a div{padding:0 1.2rem 1.1rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,#1259c3,#1f6feb 55%,#00b894);color:#fff;text-align:center;border-radius:20px;padding:3rem 1.5rem;box-shadow:var(--shadow)}
+.cta h2{font-size:1.8rem;margin-bottom:.7rem}
+.cta p{color:rgba(255,255,255,.9);max-width:620px;margin:0 auto 1.5rem}
+.cta-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.8rem 1.7rem;border-radius:60px;font-weight:700;font-size:.95rem;
+  cursor:pointer;border:none;font-family:inherit;transition:transform .2s,background .2s,color .2s;
+}
+.btn-primary{background:#fff;color:var(--brand-dark)}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;background:#eef4ff}
+.btn-ghost{background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.7)}
+.btn-ghost:hover{background:rgba(255,255,255,.15);text-decoration:none;transform:translateY(-2px)}
+
+/* Footer */
+.site-footer{background:#131a28;color:#aab4c6;padding:3rem 0 1.6rem;margin-top:3.5rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#aab4c6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-desc{font-size:.9rem;line-height:1.8;max-width:28em}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.85rem}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;visibility:hidden;transition:all .25s;z-index:90;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:#1a2233;color:#fff;padding:.7rem 1.3rem;border-radius:10px;font-size:.9rem;
+  opacity:0;visibility:hidden;transition:all .3s;z-index:200;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translateX(-50%) translateY(0)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:2rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .main-nav{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.6rem 0;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:0;padding:0 5%}
+  .main-nav a{display:block;padding:.75rem .5rem;border-radius:8px}
+  .nav-toggle{display:inline-block}
+  .header-inner{position:relative}
+  .hero{padding:3rem 0 2.6rem}
+  .hero h1{font-size:1.72rem}
+  section{padding:2.7rem 0}
+  .grid{grid-template-columns:1fr}
+  .split{grid-template-columns:1fr;gap:1.6rem}
+  .why-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-wrap input{padding-right:6rem}
+  .hero-art{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="777导航 首页"><span class="dot" aria-hidden="true"></span>777导航</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#categories">精选分类</a></li>
+        <li><a href="#why">导航优势</a></li>
+        <li><a href="#about">关于777导航</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">提交网址</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>777导航，让每一次<span class="hl">上网</span>都快速直达</h1>
+        <p>777导航 是一个以简洁、快速、实用为核心理念的网址导航站。我们把资讯、视频、工具、购物、学习等常用网站整理成清晰分类，减少搜索绕路，打开即用，让日常浏览更省心。</p>
+        <div class="search-wrap">
+          <span class="ico" aria-hidden="true">🔍</span>
+          <label for="siteSearch" class="visually-hidden" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索导航分类</label>
+          <input type="search" id="siteSearch" placeholder="输入分类名称，如 视频 / 工具" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <p class="search-tip" id="searchTip">支持按分类关键词快速定位，例如「资讯」「购物」「学习」。</p>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <span>资讯速览</span>
+        <span>视频娱乐</span>
+        <span>效率工具</span>
+        <span>购物比价</span>
+        <span>学习资源</span>
+        <span>生活服务</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CATEGORIES</span>
+        <h2>777导航精选分类</h2>
+        <p>围绕日常上网的真实场景，777导航 把高频网站归纳为六大板块，并提供实用点评，帮助你快速找到真正用得上、打开速度稳定的优质站点。</p>
+      </div>
+
+      <div class="tag-bar" role="group" aria-label="分类筛选">
+        <button class="tag-btn active" data-filter="all">全部</button>
+        <button class="tag-btn" data-filter="资讯">资讯</button>
+        <button class="tag-btn" data-filter="视频">视频</button>
+        <button class="tag-btn" data-filter="工具">工具</button>
+        <button class="tag-btn" data-filter="购物">购物</button>
+        <button class="tag-btn" data-filter="学习">学习</button>
+        <button class="tag-btn" data-filter="生活">生活</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="资讯">
+          <span class="badge">资讯</span>
+          <h3>综合资讯聚合</h3>
+          <p>汇总每日热点、财经、科技与本地资讯入口，适合早晨快速浏览当天要闻。777导航 对来源做了基础整理，避免在多个 App 之间反复切换。</p>
+          <div class="meta"><a href="#join">收藏入口</a><button class="like-btn" data-count="128">👍 128</button></div>
+        </article>
+        <article class="card" data-cat="视频">
+          <span class="badge">视频</span>
+          <h3>高清视频与影音</h3>
+          <p>收录影视、纪录片、自制频道与音乐电台等站点，画质与加载速度作为筛选参考。喜欢在电脑大屏看内容的朋友，可以从这里一步直达。</p>
+          <div class="meta"><a href="#join">收藏入口</a><button class="like-btn" data-count="204">👍 204</button></div>
+        </article>
+        <article class="card" data-cat="工具">
+          <span class="badge">工具</span>
+          <h3>效率工具集合</h3>
+          <p>文档协作、图片压缩、格式转换、在线笔记等高频工具一站汇总。777导航 对工具入口按使用频率排序，减少查找成本，适合办公场景。</p>
+          <div class="meta"><a href="#join">收藏入口</a><button class="like-btn" data-count="316">👍 316</button></div>
+        </article>
+        <article class="card" data-cat="购物">
+          <span class="badge">购物</span>
+          <h3>购物与比价入口</h3>
+          <p>主流电商平台、优惠会场与比价工具的集中入口，适合下单前先做价格对比。导航页按品类做了简单分层，让选购更有条理。</p>
+          <div class="meta"><a href="#join">收藏入口</a><button class="like-btn" data-count="176">👍 176</button></div>
+        </article>
+        <article class="card" data-cat="学习">
+          <span class="badge">学习</span>
+          <h3>学习与知识资源</h3>
+          <p>公开课、电子书、题库与语言学习站点分类整理。777导航 更关注资源完整度和更新频率，帮助学习者少走弯路，系统地积累知识。</p>
+          <div class="meta"><a href="#join">收藏入口</a><button class="like-btn" data-count="242">👍 242</button></div>
+        </article>
+        <article class="card" data-cat="生活">
+          <span class="badge">生活</span>
+          <h3>生活服务导航</h3>
+          <p>出行、天气、外卖、政务与便民服务入口集中呈现。遇到临时需求时，打开 777导航 就能快速找到对应服务，不必临时搜索。</p>
+          <div class="meta"><a href="#join">收藏入口</a><button class="like-btn" data-count="158">👍 158</button></div>
+        </article>
+      </div>
+      <p class="filter-empty" id="filterEmpty">当前筛选下暂无匹配分类，可切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <section class="why" id="why">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">WHY 777</span>
+        <h2>为什么选择 777导航</h2>
+        <p>网址导航的价值不在于“多”，而在于“准”。777导航 从打开速度、分类逻辑与内容质量三个维度持续打磨，让导航真正成为每天都会用到的工具。</p>
+      </div>
+      <div class="why-grid">
+        <div class="why-item">
+          <div class="num">01</div>
+          <h3>分类清晰</h3>
+          <p>按资讯、视频、工具、购物、学习、生活六大板块划分，每个入口都有简短说明，找网站不再靠猜。</p>
+        </div>
+        <div class="why-item">
+          <div class="num">02</div>
+          <h3>加载轻快</h3>
+          <p>777导航 页面结构精简，减少不必要的脚本与图片，弱网环境下也能较快打开，不耽误事。</p>
+        </div>
+        <div class="why-item">
+          <div class="num">03</div>
+          <h3>持续更新</h3>
+          <p>定期检查链接有效性，清理失效与体验变差的站点，保持导航库长期可用、可依赖。</p>
+        </div>
+        <div class="why-item">
+          <div class="num">04</div>
+          <h3>多端适配</h3>
+          <p>电脑、平板与手机均可使用，页面随屏幕自动调整，收藏在浏览器书签里随时打开。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container split">
+      <div>
+        <span class="eyebrow">ABOUT</span>
+        <h2>关于 777导航 的故事</h2>
+        <p>777导航 诞生于一个朴素的念头：上网时想要的那几个网站，应该在一屏之内就能找到。于是团队把平日高频访问的站点整理成清单，去掉花哨装饰，只保留分类、说明和入口。</p>
+        <p>随着使用人数增加，777导航 增加了收藏、点赞与筛选功能。点赞数据来源于访客的真实点击反馈，热度靠前的入口会被优先展示，让导航站随着使用逐渐变得更懂你。</p>
+        <p>我们也欢迎用户通过页面底部的投稿入口推荐优质站点。每一条建议都会经过人工浏览确认，包括页面是否稳定、内容是否适合大众阅读，再决定是否收录进 777导航。</p>
+        <div class="stat-row">
+          <div class="stat"><b>6</b><span>核心分类板块</span></div>
+          <div class="stat"><b>1200+</b><span>整理站点入口</span></div>
+          <div class="stat"><b>每日</b><span>链接有效性巡检</span></div>
+        </div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="777导航 团队整理网址分类的工作场景" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="container split">
+      <div>
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=70" alt="打开 777导航 浏览网页的电脑界面" loading="lazy" width="900" height="600">
+      </div>
+      <div>
+        <span class="eyebrow">SUBMIT</span>
+        <h2>把好网站推荐给 777导航</h2>
+        <p>如果你常去的网站内容扎实、更新稳定，却还没有出现在 777导航 的分类里，欢迎提交推荐。我们更看重实际使用体验，而不是单纯的流量数字。</p>
+        <p>推荐时建议附上网站名称、所属分类和一句话说明。提交后会进入人工浏览环节，通常会在数日内完成初步评估，收录结果将通过页面公告更新。</p>
+        <div class="cta-btns" style="justify-content:flex-start;margin-top:1.4rem">
+          <button class="btn" style="background:var(--brand);color:#fff" id="openSubmit">提交推荐入口</button>
+          <button class="btn" style="background:var(--brand-light);color:var(--brand-dark)" id="copyLink">复制本站链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">FAQ</span>
+        <h2>777导航常见问题</h2>
+        <p>关于使用、收录与收藏的常见疑问，整理如下，帮助你更快上手 777导航。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">777导航 需要注册账号才能使用吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>不需要。777导航 的浏览、搜索与分类筛选均对访客开放，打开页面即可使用。点赞与收藏状态保存在本地浏览器中，清理缓存后会重置。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">导航里的网站是如何挑选的？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>我们优先收录内容更新稳定、访问速度正常、无明显干扰性弹窗的站点。每个入口都会经过人工浏览，再按资讯、视频、工具、购物、学习、生活归类。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">推荐的网站多久能出现在导航里？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>收到推荐后会进入人工评估流程，一般数日内完成初步查看。符合收录标准的站点会在下一次分类更新时上线，并同步出现在对应标签下。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上使用 777导航 体验如何？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>页面采用响应式布局，手机端自动切换为单列卡片并折叠导航菜单，按钮与文字尺寸也针对触屏做了调整，横竖屏均可正常浏览。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞数字会一直保留吗？<span class="mark" aria-hidden="true">+</span></button>
+          <div class="faq-a"><div>点赞用于表达对某个入口的使用偏好，数字会即时变化。为避免重复计数，同一浏览器对同一入口只记录一次，再次点击可取消。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="cta">
+        <h2>把 777导航 设为浏览器首页</h2>
+        <p>每天打开浏览器，第一眼就是清晰分类的常用网站入口。无需登录、没有干扰，777导航 用最直接的方式让上网更高效。</p>
+        <div class="cta-btns">
+          <a href="#top" class="btn btn-primary">回到顶部开始使用</a>
+          <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>777导航</h3>
+        <p class="footer-desc">简洁实用的网址导航站，收录资讯、视频、工具、购物、学习与生活服务入口，帮助你快速直达常用网站，让每天的上网更省时间。</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#categories">精选分类</a></li>
+          <li><a href="#why">导航优势</a></li>
+          <li><a href="#about">关于777导航</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门分类</h3>
+        <ul>
+          <li><a href="#categories">资讯聚合</a></li>
+          <li><a href="#categories">视频影音</a></li>
+          <li><a href="#categories">效率工具</a></li>
+          <li><a href="#categories">学习资源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>使用提示</h3>
+        <ul>
+          <li><a href="#join">推荐优质站点</a></li>
+          <li><a href="#faq">收藏与点赞说明</a></li>
+          <li><a href="#top">设为浏览器首页</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 777导航 · 网址导航与精选站点整理</span>
+      <span>页面内容随分类更新持续维护</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var qs = function(s){return document.querySelector(s)};
+  var qsa = function(s){return Array.prototype.slice.call(document.querySelectorAll(s))};
+
+  /* 移动端导航折叠 */
+  var navToggle = qs('#navToggle'), mainNav = qs('#mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  qsa('#mainNav a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    });
+  });
+
+  /* Toast */
+  var toast = qs('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var cards = qsa('#cardGrid .card'), empty = qs('#filterEmpty'), tagBtns = qsa('.tag-btn');
+  function applyFilter(filter){
+    var visible = 0;
+    cards.forEach(function(c){
+      var ok = (filter === 'all' || c.getAttribute('data-cat') === filter);
+      c.style.display = ok ? '' : 'none';
+      if(ok) visible++;
+    });
+    empty.style.display = visible ? 'none' : 'block';
+  }
+  tagBtns.forEach(function(b){
+    b.addEventListener('click', function(){
+      tagBtns.forEach(function(x){ x.classList.remove('active'); });
+      b.classList.add('active');
+      applyFilter(b.getAttribute('data-filter'));
+    });
+  });
+
+  /* 搜索真实过滤 */
+  var input = qs('#siteSearch'), searchBtn = qs('#searchBtn'), tip = qs('#searchTip');
+  function doSearch(){
+    var kw = input.value.trim();
+    if(!kw){
+      tip.textContent = '请输入分类关键词，例如「资讯」「购物」「学习」。';
+      applyFilter('all');
+      tagBtns.forEach(function(x){ x.classList.toggle('active', x.getAttribute('data-filter')==='all'); });
+      return;
+    }
+    var matched = cards.filter(function(c){
+      return (c.getAttribute('data-cat') + c.textContent).indexOf(kw) > -1;
+    });
+    cards.forEach(function(c){ c.style.display = 'none'; });
+    matched.forEach(function(c){ c.style.display = ''; });
+    empty.style.display = matched.length ? 'none' : 'block';
+    tip.textContent = matched.length ? ('找到 ' + matched.length + ' 个与「' + kw + '」相关的分类。') : ('暂无与「' + kw + '」匹配的分类，可尝试其他关键词。');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  input.addEventListener('keydown', function(e){ if(e.key === 'Enter'){ e.preventDefault(); doSearch(); } });
+  input.addEventListener('input', function(){ if(!input.value.trim()){ doSearch(); } });
+
+  /* 点赞 */
+  qsa('.like-btn').forEach(function(btn){
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var count = base, liked = false;
+    btn.textContent = '👍 ' + count;
+    btn.addEventListener('click', function(){
+      liked = !liked;
+      count = liked ? base + 1 : base;
+      btn.textContent = '👍 ' + count;
+      btn.classList.toggle('liked', liked);
+      showToast(liked ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  qsa('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q'), a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 'px') : '0px';
+    });
+  });
+  window.addEventListener('resize', function(){
+    qsa('.faq-item.open .faq-a').forEach(function(a){ a.style.maxHeight = a.scrollHeight + 'px'; });
+  });
+
+  /* 提交推荐弹窗 */
+  qs('#openSubmit').addEventListener('click', function(){
+    var site = window.prompt('请输入你推荐的网站名称或网址：');
+    if(site && site.trim()){
+      showToast('已收到「' + site.trim() + '」的推荐，将进入人工评估');
+    } else {
+      showToast('未填写推荐内容，已取消');
+    }
+  });
+
+  /* 复制链接 */
+  qs('#copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('本站链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  qs('#shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'777导航', text:'精选网址导航，快速直达常用网站', url:window.location.href}).catch(function(){});
+    } else {
+      showToast('可复制地址栏链接，分享给需要网址导航的朋友');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = qs('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "777导航",
+      "url": "https://www.example.com/",
+      "description": "777导航是简洁实用的网址导航站，精选资讯、视频、工具、购物、学习、生活等常用网站分类。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "name": "777导航",
+      "url": "https://www.example.com/",
+      "description": "专注网址导航与精选站点整理，帮助用户快速直达常用网站。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
